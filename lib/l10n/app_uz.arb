@@ -1,0 +1,694 @@
+{
+  "@@locale": "uz",
+  "appTitle": "Pro Gym",
+  "languageName": "Oʻzbekcha",
+  "navCheckIn": "Check-in",
+  "navDashboard": "Dashboard",
+  "navMembers": "Aʼzolar",
+  "navSchedule": "Sozlamalar",
+  "navScheduleShort": "Sozlamalar",
+  "navAdmins": "Adminlar",
+  "roleSuperAdmin": "Super admin",
+  "ownerName": "Zal egasi",
+  "comingSoonTitle": "Bu boʻlim tez orada",
+  "comingSoonBody": "Maketdagi koʻrinishda keyingi bosqichda yoziladi.",
+  "close": "Yopish",
+  "later": "Keyinroq",
+  "back": "Orqaga",
+  "retry": "Qayta urinish",
+  "optional": "(ixtiyoriy)",
+  "guest": "Mehmon",
+  "errorGeneric": "Nimadir xato ketdi. Qayta urinib koʻring.",
+  "money": "{amount} soʻm",
+  "@money": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "daysLeft": "{count, plural, other{{count} kun qoldi}}",
+  "@daysLeft": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "daysCount": "{count, plural, other{{count} kun}}",
+  "@daysCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "gymOpenUntil": "Ochiq · {hours}",
+  "@gymOpenUntil": {
+    "placeholders": {
+      "hours": {
+        "type": "String"
+      }
+    }
+  },
+  "gymClosedNow": "Hozir yopiq",
+  "scanTitle": "QR skanerlash",
+  "cameraActive": "Kamera faol",
+  "scanHint": "Aʼzo QR kodini kameraga koʻrsating, kirish oʻzi yoziladi",
+  "cameraUnavailable": "Kamera ishlamayapti. Ruxsat berilganini tekshiring yoki qidiruvdan foydalaning.",
+  "switchCamera": "Kamerani almashtirish (old / orqa)",
+  "searchLabel": "Ism yoki telefon raqam boʻyicha qidirish",
+  "searchHint": "Jasur yoki 90 123",
+  "clearSearch": "Qidiruvni tozalash",
+  "searchTooShort": "Kamida 2 ta harf yoki raqam yozing.",
+  "searchNoResults": "Hech kim topilmadi. Ismni yoki raqamni tekshiring.",
+  "actionArrived": "Keldi",
+  "actionView": "Koʻrish",
+  "actionPay": "Toʻlov",
+  "sellDailyPass": "Kunlik kirish sotish",
+  "openKiosk": "Kiosk rejimini yoqish",
+  "todayTitle": "Bugun kirganlar",
+  "todayTotal": "Jami",
+  "kindVip": "VIP",
+  "kindDaily": "Kunlik",
+  "todayEmpty": "Bugun hali hech kim kirmagan.",
+  "repeatEntry": "qayta",
+  "methodQr": "QR",
+  "methodSearch": "Qidiruv",
+  "methodKiosk": "Kiosk",
+  "methodGymQr": "Zal QR",
+  "chipVipExpired": "VIP tugagan",
+  "chipCheckedIn": "Bugun kirgan",
+  "chipDaily": "Kunlik",
+  "chipClosed": "Zal yopiq",
+  "chipDayNotAllowed": "Bugun mumkin emas",
+  "resultVipActive": "VIP faol",
+  "resultVipExpiring": "VIP tugayapti",
+  "resultVipExpired": "Obuna tugagan",
+  "resultAlreadyIn": "Takroriy kirish",
+  "resultDaily": "Kunlik kirish",
+  "resultClosed": "Zal yopiq",
+  "resultDayNotAllowed": "Ruxsat yoʻq",
+  "resultUnknown": "Topilmadi",
+  "resultAdmitted": "Kiritildi",
+  "titleEntryRecorded": "Kirish yozildi · {time}",
+  "@titleEntryRecorded": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "titleExpiringRecorded": "{count, plural, other{{count} kun qoldi · kirish yozildi}}",
+  "@titleExpiringRecorded": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "titleNotRecorded": "Kirish yozilmadi",
+  "titleAlreadyIn": "Bugun {time} da kirgan",
+  "@titleAlreadyIn": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "titleTakePayment": "Toʻlovni qabul qiling",
+  "titleClosed": "Hozir ish vaqti emas",
+  "titleDayNotAllowed": "Bu tarif bugun amal qilmaydi",
+  "titleUnknownQr": "QR kod tanilmadi",
+  "fieldPlan": "Tarif",
+  "fieldPeriod": "Muddat",
+  "fieldLeft": "Qolgan",
+  "fieldMethod": "Usul",
+  "fieldEnded": "Tugagan",
+  "fieldFirstVisit": "Bugungi kirish",
+  "planVipMonth": "VIP · 1 oy",
+  "planDaily": "Kunlik",
+  "daysUsed": "{total} kundan {used} kuni oʻtdi",
+  "@daysUsed": {
+    "placeholders": {
+      "total": {
+        "type": "int"
+      },
+      "used": {
+        "type": "int"
+      }
+    }
+  },
+  "autoCloseHint": "Oyna bir necha soniyada oʻzi yopiladi",
+  "expiringHint": "Mijozga uzaytirishni taklif qiling",
+  "expiredChoose": "Kiritish uchun toʻlov turini tanlang:",
+  "alreadyInBody": "VIP kuniga 1 marta hisoblanadi. Mijoz chiqib qaytgan boʻlsa, qayta kiritishingiz mumkin, bu yangi kirish sifatida sanalmaydi.",
+  "closedBodyHours": "Bugungi ish vaqti: {hours}.",
+  "@closedBodyHours": {
+    "placeholders": {
+      "hours": {
+        "type": "String"
+      }
+    }
+  },
+  "closedBodyDayOff": "Bugun dam olish kuni.",
+  "closedVipHint": "VIP aʼzoni ish vaqtidan tashqari kiritish mumkin.",
+  "dayNotAllowedBody": "Aʼzoning tarifi bu hafta kuniga tegishli emas.",
+  "unknownQrBody": "QR eskirgan yoki yaroqsiz boʻlishi mumkin. Aʼzoni ism yoki telefon raqami orqali qidiring.",
+  "entryCancelled": "Kirish bekor qilindi",
+  "actionRenewVip": "VIP uzaytirish · {price}",
+  "@actionRenewVip": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "actionDailyToday": "Bugun kunlik · {price}",
+  "@actionDailyToday": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "actionEnterAnyway": "Baribir kiritish",
+  "actionCancelEntry": "Kirishni bekor qilish",
+  "actionSearchInstead": "Qidiruv orqali topish",
+  "paymentMethod": "Toʻlov usuli",
+  "payCash": "Naqd",
+  "payCard": "Karta",
+  "payClick": "Click",
+  "payPayme": "Payme",
+  "fieldName": "Ism",
+  "fieldPhone": "Telefon",
+  "saveMember": "Keyingi safar tez topish uchun saqlash",
+  "total": "Jami",
+  "confirmDaily": "Toʻlov olindi · Kiritish",
+  "confirmRenew": "Toʻlov olindi · Uzaytirish",
+  "renewTitle": "Obuna sotish",
+  "validationNameRequired": "Saqlash uchun ismni kiriting",
+  "validationPhoneInvalid": "Telefon raqam notoʻgʻri",
+  "kioskMode": "Kiosk rejimi",
+  "kioskWelcome": "Xush kelibsiz!",
+  "kioskPrompt": "Aʼzo raqamingizni kiriting",
+  "kioskIdleHint": "Raqamingiz QR kartangizda va Telegram botda yozilgan.",
+  "kioskItsMe": "Bu men — kirish",
+  "kioskNotMe": "Men emas",
+  "kioskChooseName": "Bu raqam bilan bir nechta aʼzo bor. Ismingizni tanlang:",
+  "kioskNotFound": "Bu raqam bilan aʼzo topilmadi",
+  "kioskAskAdmin": "Iltimos, administratorga murojaat qiling.",
+  "kioskRetry": "Qaytadan kiritish",
+  "kioskEntryRecorded": "Kirish yozildi · {time}",
+  "@kioskEntryRecorded": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "kioskGoodWorkout": "Yaxshi mashgʻulot, {name}!",
+  "@kioskGoodWorkout": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "kioskNext": "Keyingi aʼzo",
+  "kioskClear": "Tozalash",
+  "kioskBackspace": "Oxirgi raqamni oʻchirish",
+  "kioskOrQr": "yoki QR kodingizni planshet kamerasiga koʻrsating",
+  "kioskExit": "Admin rejimiga qaytish",
+  "kioskPinTitle": "Admin PIN kodi",
+  "kioskPinHint": "Hozircha PIN: 0000",
+  "kioskPinWrong": "PIN notoʻgʻri",
+  "kioskPinConfirm": "Chiqish",
+  "kioskDeniedExpired": "Obunangiz tugagan.",
+  "kioskDeniedAlreadyIn": "Bugun allaqachon kirgansiz.",
+  "kioskDeniedDaily": "Kunlik toʻlov kerak.",
+  "kioskDeniedClosed": "Zal hozir yopiq.",
+  "kioskDeniedDay": "Tarifingiz bugun amal qilmaydi.",
+  "kioskEnteredDigits": "Kiritilgan raqamlar",
+  "kioskKeypad": "Raqam klaviaturasi",
+  "newMember": "Yangi aʼzo",
+  "newMemberTitle": "Yangi aʼzo qoʻshish",
+  "planDailyHint": "Har kelganda {price}",
+  "@planDailyHint": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "planVipHint": "{days} kun · {price}",
+  "@planVipHint": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      },
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "memberSave": "Saqlash",
+  "memberSaveAndPay": "Toʻlov olindi · Saqlash",
+  "memberAdded": "Aʼzo qoʻshildi",
+  "memberQrTitle": "Aʼzo QR kodi",
+  "memberQrHint": "Bu QR kodni aʼzoga bering: telefoniga rasmga olsin yoki chop eting.",
+  "memberCode": "ID: {code}",
+  "@memberCode": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "actionCheckInNow": "Hozir kiritish",
+  "actionShowQr": "QR kod",
+  "actionBuyVip": "VIP sotish · {price}",
+  "@actionBuyVip": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "actionSendQr": "QR ni yuborish",
+  "qrShareText": "{name}, bu sizning Pro Gym QR kodingiz. Zalga kirishda koʻrsating.",
+  "@qrShareText": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "qrShareBotLine": "QR kodni istalgan vaqtda olish va VIP eslatmalari uchun Telegram bot: {link}",
+  "@qrShareBotLine": {
+    "placeholders": {
+      "link": {
+        "type": "String"
+      }
+    }
+  },
+  "qrShareFailed": "Yuborib boʻlmadi. Qayta urinib koʻring.",
+  "telegramBotHint": "Yoki aʼzo Telegramda {bot} botiga telefon raqamini yuborsin: QR oʻzi keladi.",
+  "@telegramBotHint": {
+    "placeholders": {
+      "bot": {
+        "type": "String"
+      }
+    }
+  },
+  "roleAdmin": "Admin",
+  "signOut": "Chiqish",
+  "loginTitle": "Kirish",
+  "loginSubtitle": "Admin akkauntingiz bilan kiring",
+  "emailLabel": "Email",
+  "passwordLabel": "Parol",
+  "showPassword": "Parolni koʻrsatish",
+  "loginButton": "Kirish",
+  "loginInvalid": "Email yoki parol notoʻgʻri.",
+  "loginNotAdmin": "Bu akkaunt admin emas. Super admin sizni adminlar roʻyxatiga qoʻshishi kerak.",
+  "loginSchemaMissing": "Baza sozlanmagan: supabase/schema.sql ni SQL Editorda ishga tushiring.",
+  "loginNetwork": "Serverga ulanib boʻlmadi. Internetni tekshirib, qayta urinib koʻring.",
+  "settingsTitle": "Sozlamalar",
+  "settingsReadOnly": "Sozlamalarni faqat ruxsati bor admin oʻzgartira oladi.",
+  "saveChanges": "Saqlash",
+  "savedToast": "Saqlandi",
+  "sectionSchedule": "Haftalik ish jadvali",
+  "openDaysCount": "Haftada {count} kun ochiq",
+  "@openDaysCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dayOff": "Dam olish kuni",
+  "opensAt": "Ochilish",
+  "closesAt": "Yopilish",
+  "scheduleHint": "Yopiq vaqtda check-in qilinmaydi, kioskda “Zal yopiq” chiqadi.",
+  "sectionSpecialDays": "Maxsus kunlar",
+  "specialDaysHint": "Bayram yoki qisqa kunlar. Haftalik jadvaldan ustun turadi.",
+  "noSpecialDays": "Maxsus kunlar yoʻq.",
+  "addDay": "Kun qoʻshish",
+  "dateLabel": "Sana",
+  "noteLabel": "Izoh",
+  "specialClosed": "Yopiq",
+  "specialShort": "Qisqa kun",
+  "specialClosedAllDay": "Kun boʻyi yopiq",
+  "removeDay": "Oʻchirish",
+  "cancel": "Bekor qilish",
+  "add": "Qoʻshish",
+  "sectionPlans": "Tariflar",
+  "planDailyTitle": "Bir martalik kirish",
+  "planVipTitle": "1 oylik obuna",
+  "priceLabel": "Narx",
+  "durationLabel": "Muddat",
+  "daysUnit": "kun",
+  "visitsPerDayLabel": "Kuniga kirish",
+  "visitsOnce": "1 marta",
+  "visitsUnlimited": "Cheksiz",
+  "allowedDaysLabel": "Qaysi kunlari kelishi mumkin",
+  "sectionAccount": "Hisob",
+  "languageLabel": "Til",
+  "validationHoursInvalid": "Yopilish vaqti ochilishdan keyin boʻlishi kerak.",
+  "validationPriceInvalid": "Narxni toʻgʻri kiriting.",
+  "validationDurationInvalid": "Muddatni kiriting (kamida 1 kun).",
+  "validationWeekdaysEmpty": "Kamida bitta kunni tanlang.",
+  "offlineBanner": "Demo rejimi: Supabase kalitlarisiz ishga tushdi, maʼlumotlar saqlanmaydi. Ilovani “make run” bilan oching.",
+  "membersCount": "{count} ta aʼzo",
+  "@membersCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "filterAll": "Hammasi",
+  "filterVipActive": "VIP faol",
+  "filterExpiring": "Tugayapti",
+  "filterExpired": "Tugagan",
+  "filterDaily": "Kunlik",
+  "membersSearchHint": "Ism yoki telefon",
+  "membersEmpty": "Hali aʼzo yoʻq. Birinchisini qoʻshing.",
+  "membersNoMatch": "Bu filtr boʻyicha hech kim topilmadi.",
+  "colMember": "Aʼzo",
+  "colPlan": "Tarif",
+  "colStatus": "Holat",
+  "colEnds": "Tugash sanasi",
+  "colLastVisit": "Oxirgi kirish",
+  "neverVisited": "Hali kelmagan",
+  "todayAt": "Bugun, {time}",
+  "@todayAt": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "yesterdayAt": "Kecha, {time}",
+  "@yesterdayAt": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "statusActive": "Faol",
+  "statusExpired": "Tugagan",
+  "statusDaily": "Kunlik",
+  "selectMemberHint": "Aʼzoni tanlang",
+  "sectionSubscription": "Obuna",
+  "sectionVisits": "Kirishlar tarixi",
+  "sectionPayments": "Toʻlovlar",
+  "noVisits": "Hali kirish yoʻq.",
+  "noPayments": "Toʻlovlar yoʻq.",
+  "noVipYet": "VIP olinmagan. Har kelganda kunlik toʻlaydi.",
+  "actionSellVip": "VIP sotish",
+  "actionExtendVip": "VIP uzaytirish",
+  "actionCheckIn": "Kirish yozish",
+  "actionEdit": "Tahrirlash",
+  "editMemberTitle": "Aʼzoni tahrirlash",
+  "telegramLinked": "Telegram ulangan",
+  "telegramNotLinked": "Telegram ulanmagan",
+  "purposeDailyPass": "Kunlik kirish",
+  "purposeVipNew": "VIP · yangi",
+  "purposeVipRenewal": "VIP · uzaytirish",
+  "vipSold": "VIP sotildi: {date} gacha",
+  "@vipSold": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "memberUpdated": "Saqlandi",
+  "permCheckIn": "Check-in qilish (QR va qidiruv)",
+  "permKiosk": "Kiosk rejimi",
+  "permDailyPass": "Kunlik toʻlov qabul qilish",
+  "permMembersEdit": "Aʼzo qoʻshish va tahrirlash",
+  "permVipSell": "VIP sotish va uzaytirish",
+  "permPaymentCancel": "Toʻlovni bekor qilish",
+  "permReportsView": "Dashboard va daromadni koʻrish",
+  "permSettingsEdit": "Ish jadvali va tariflarni oʻzgartirish",
+  "adminsTitle": "Adminlar va ruxsatlar",
+  "addAdmin": "Admin qoʻshish",
+  "adminAllPermissions": "Barcha ruxsatlar · oʻchirib boʻlmaydi",
+  "adminYou": "Siz",
+  "setPassword": "Parolni almashtirish",
+  "deleteAdmin": "Adminni oʻchirish",
+  "deleteAdminConfirm": "{name} endi ilovaga kira olmaydi. Oʻchirilsinmi?",
+  "@deleteAdminConfirm": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "delete": "Oʻchirish",
+  "newPasswordLabel": "Parol (kamida 6 belgi)",
+  "passwordChanged": "Parol almashtirildi",
+  "adminCreated": "Admin qoʻshildi. Unga email va parolni bering.",
+  "permissionsLabel": "Ruxsatlar",
+  "generatePassword": "Parol yaratish",
+  "validationEmailInvalid": "Email notoʻgʻri.",
+  "validationPasswordShort": "Parol kamida 6 belgidan iborat boʻlsin.",
+  "validationEmailTaken": "Bu email allaqachon band.",
+  "adminsHint": "Har bir admin faqat yoqilgan ishni qila oladi. Oʻzgarish darhol saqlanadi.",
+  "dashboardTitle": "Bugungi holat",
+  "kpiVisitsToday": "Bugun kirganlar",
+  "kpiVisitsBreakdown": "Obuna {vip} · Kunlik {daily}",
+  "@kpiVisitsBreakdown": {
+    "placeholders": {
+      "vip": {
+        "type": "int"
+      },
+      "daily": {
+        "type": "int"
+      }
+    }
+  },
+  "kpiActiveVip": "Faol VIP aʼzolar",
+  "kpiMembersTotal": "Jami aʼzolar: {count}",
+  "@kpiMembersTotal": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "kpiExpiring": "3 kun ichida tugaydi",
+  "kpiExpiringHint": "Uzaytirishni taklif qiling",
+  "kpiRevenueToday": "Bugungi tushum",
+  "kpiRevenueBreakdown": "Kunlik {daily} · VIP {vip}",
+  "@kpiRevenueBreakdown": {
+    "placeholders": {
+      "daily": {
+        "type": "String"
+      },
+      "vip": {
+        "type": "String"
+      }
+    }
+  },
+  "chartTitle": "Kirishlar · oxirgi 7 kun",
+  "chartTodayPartial": "Bugungi ustun ochroq: kun hali tugamagan.",
+  "chartClosed": "dam",
+  "expiringTitle": "Tugayotgan obunalar",
+  "expiringEmpty": "Yaqin 3 kunda tugaydigan obuna yoʻq.",
+  "paymentsTodayTitle": "Bugungi toʻlovlar",
+  "paymentsCount": "Jami · {count} ta toʻlov",
+  "@paymentsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "refresh": "Yangilash",
+  "planMonthly": "Oylik",
+  "kindMonthly": "Oylik",
+  "kindTrial": "Bepul",
+  "kindSubscription": "Obuna",
+  "planMonthlyTitle": "1 oy, kirishlar soni bilan",
+  "planMonthlyHint": "{count} marta · {price}",
+  "@planMonthlyHint": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "genderLabel": "Jinsi · narx shunga qarab qoʻyiladi",
+  "genderMale": "Erkak",
+  "genderFemale": "Ayol",
+  "pricesMale": "Erkaklar",
+  "pricesFemale": "Ayollar",
+  "visitsPerPeriodLabel": "Kirishlar soni (muddat ichida)",
+  "visitsUnit": "marta",
+  "visitsPerPeriodHint": "Kun ora kelish ≈ 13 marta. Tugasa, muddat oxirini kutmay yana toʻlaydi.",
+  "firstVisitFreeTitle": "Birinchi kirish bepul",
+  "firstVisitFreeBody": "Yangi aʼzo bir marta tekin kiradi. Har bir aʼzoga (ID boʻyicha) faqat bir marta.",
+  "planTrial": "Birinchi kirish",
+  "planTrialHint": "Bepul, bir marta",
+  "free": "Bepul",
+  "actionFreeEntry": "Bepul kiritish",
+  "resultTrial": "Birinchi kirish · bepul",
+  "firstVisitFreeNote": "Tarifi yoʻq va zalga hali kelmagan. Birinchi kirish tekin, faqat bir marta.",
+  "resultVisitsUsedUp": "Kirishlar tugadi",
+  "titleVisitsUsedUp": "{limit} / {limit} · kirish yozilmadi",
+  "@titleVisitsUsedUp": {
+    "placeholders": {
+      "limit": {
+        "type": "int"
+      }
+    }
+  },
+  "visitsUsedUpBody": "{limit} ta kirishning hammasi ishlatildi ({until} gacha edi). Davom etish uchun yana toʻlaydi.",
+  "@visitsUsedUpBody": {
+    "placeholders": {
+      "limit": {
+        "type": "int"
+      },
+      "until": {
+        "type": "String"
+      }
+    }
+  },
+  "actionRenewPlan": "{plan} uzaytirish · {price}",
+  "@actionRenewPlan": {
+    "placeholders": {
+      "plan": {
+        "type": "String"
+      },
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "actionSellPlan": "{plan} sotish · {price}",
+  "@actionSellPlan": {
+    "placeholders": {
+      "plan": {
+        "type": "String"
+      },
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "sellPlanTitle": "{plan} · {days} kun",
+  "@sellPlanTitle": {
+    "placeholders": {
+      "plan": {
+        "type": "String"
+      },
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "fieldVisits": "Kirishlar",
+  "visitsProgress": "{used} / {limit} · {left} ta qoldi",
+  "@visitsProgress": {
+    "placeholders": {
+      "used": {
+        "type": "int"
+      },
+      "limit": {
+        "type": "int"
+      },
+      "left": {
+        "type": "int"
+      }
+    }
+  },
+  "resultPlanActive": "{plan} faol",
+  "@resultPlanActive": {
+    "placeholders": {
+      "plan": {
+        "type": "String"
+      }
+    }
+  },
+  "resultPlanExpiring": "{plan} tugayapti",
+  "@resultPlanExpiring": {
+    "placeholders": {
+      "plan": {
+        "type": "String"
+      }
+    }
+  },
+  "resultPlanExpired": "{plan} tugagan",
+  "@resultPlanExpired": {
+    "placeholders": {
+      "plan": {
+        "type": "String"
+      }
+    }
+  },
+  "titleVisitsLeftRecorded": "{count} ta kirish qoldi · kirish yozildi",
+  "@titleVisitsLeftRecorded": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "chipVisitsUsedUp": "Kirishlar tugagan",
+  "chipPlanLeft": "{plan} · {left}",
+  "@chipPlanLeft": {
+    "placeholders": {
+      "plan": {
+        "type": "String"
+      },
+      "left": {
+        "type": "String"
+      }
+    }
+  },
+  "visitsLeftShort": "{count} ta kirish",
+  "@visitsLeftShort": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "kioskDeniedVisitsUsedUp": "Oylik kirishlaringiz tugadi.",
+  "memberNumber": "№ {number}",
+  "@memberNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "memberNumberLabel": "Aʼzo raqami",
+  "validationGenderRequired": "Jinsini tanlang",
+  "validationVisitsInvalid": "Kirishlar soni kamida 1 boʻlsin",
+  "errorFirstVisitUsed": "Bepul birinchi kirish bu aʼzo uchun ishlatilgan",
+  "pricesSuperOnly": "Narxlarni faqat super admin oʻzgartira oladi",
+  "purposeMonthlyNew": "Oylik · yangi",
+  "purposeMonthlyRenewal": "Oylik · uzaytirish",
+  "payAndEnter": "Toʻlash va kiritish",
+  "entryRecordedShort": "Kirish yozildi",
+  "planNone": "Tarifsiz · har kelganda toʻlaydi",
+  "validationMemberExists": "Bu raqam bilan aʼzo bor: {name} (№ {number})",
+  "@validationMemberExists": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "number": {
+        "type": "int"
+      }
+    }
+  }
+}
